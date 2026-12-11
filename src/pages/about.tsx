@@ -2,10 +2,25 @@ import { motion } from "framer-motion";
 import { Layout } from "@/components/layout";
 import { cn } from "@/lib/utils";
 import { useI18n } from "@/lib/i18n";
+import portfolio, { localize } from "@/lib/portfolio-data";
 
 export default function About() {
-  const { t, dir } = useI18n();
-  const a = t.about;
+  const { t, dir, lang } = useI18n();
+  const a = portfolio.about;
+  const journey = [
+    ...portfolio.education.filter((item) => item.visible).map((item) => ({
+      id: item.id,
+      period: item.period,
+      title: localize(item.degree, lang),
+      description: `${localize(item.institution, lang)}\n${localize(item.description, lang)}`,
+    })),
+    ...portfolio.experience.filter((item) => item.visible && localize(item.title, lang) && localize(item.description, lang)).map((item) => ({
+      id: item.id,
+      period: item.period,
+      title: localize(item.title, lang),
+      description: `${localize(item.organization, lang)}\n${localize(item.description, lang)}`,
+    })),
+  ];
 
   return (
     <Layout>
@@ -17,7 +32,7 @@ export default function About() {
             initial={{ opacity: 0, y: 50 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}
             className={cn("font-display leading-[0.85] mb-12 text-foreground", a.headingSize)}
           >
-            {a.heroLine1}<br /><span className="text-primary">{a.heroLine2}</span>
+            {localize(a.heroLine1, lang)}<br /><span className="text-primary">{localize(a.heroLine2, lang)}</span>
           </motion.h1>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 mt-20">
@@ -41,29 +56,29 @@ export default function About() {
                 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.4 }}
                 className="font-display text-3xl md:text-4xl mb-6"
               >
-                {a.mission}
+                {localize(a.mission, lang)}
               </motion.h3>
               <motion.p
                 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.5 }}
                 className="font-sans text-lg text-muted-foreground leading-relaxed mb-8"
               >
-                {a.missionP1}
+                {localize(a.paragraphs[0], lang)}
               </motion.p>
               <motion.p
                 initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.6 }}
                 className="font-sans text-lg text-muted-foreground leading-relaxed"
               >
-                {a.missionP2}
+                {localize(a.paragraphs[1], lang)}
               </motion.p>
 
               <div className="mt-16 grid grid-cols-2 gap-8">
                 <div>
-                  <div className="font-display text-5xl md:text-6xl text-primary mb-2">{a.stat1Val}</div>
-                  <div className="font-sans text-sm tracking-widest uppercase text-muted-foreground font-bold">{a.stat1Label}</div>
+                  <div className="font-display text-5xl md:text-6xl text-primary mb-2">{a.stat1Value}</div>
+                  <div className="font-sans text-sm tracking-widest uppercase text-muted-foreground font-bold">{localize(a.stat1Label, lang)}</div>
                 </div>
                 <div>
-                  <div className="font-display text-5xl md:text-6xl text-primary mb-2">{a.stat2Val}</div>
-                  <div className="font-sans text-sm tracking-widest uppercase text-muted-foreground font-bold">{a.stat2Label}</div>
+                  <div className="font-display text-5xl md:text-6xl text-primary mb-2">{a.stat2Value}</div>
+                  <div className="font-sans text-sm tracking-widest uppercase text-muted-foreground font-bold">{localize(a.stat2Label, lang)}</div>
                 </div>
               </div>
             </div>
@@ -74,16 +89,16 @@ export default function About() {
       <section className="py-32 bg-secondary px-6 relative border-y border-border">
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-24">
-            <h2 className="text-4xl md:text-6xl font-display text-white">{a.processTitle}</h2>
-            <p className="font-sans text-base md:text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">{a.processSubtitle}</p>
+            <h2 className="text-4xl md:text-6xl font-display text-white">{localize(a.journeyTitle, lang)}</h2>
+            <p className="font-sans text-base md:text-lg text-muted-foreground mt-4 max-w-2xl mx-auto">{localize(a.journeySubtitle, lang)}</p>
           </div>
 
           <div className="relative">
             <div className="hidden md:block absolute left-1/2 top-0 bottom-0 w-px bg-border -translate-x-1/2" />
 
-            {a.steps.map((item, index) => (
+            {journey.map((item, index) => (
               <motion.div
-                key={index}
+                key={item.id}
                 initial={{ opacity: 0, y: 30 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-100px" }}
@@ -99,9 +114,9 @@ export default function About() {
                 </div>
 
                 <div className={cn("w-full md:w-1/2 pt-12 md:pt-0", index % 2 === 0 ? "md:pl-16 text-left" : "md:pr-16 md:text-right")}>
-                  <div className="font-display text-primary text-2xl mb-2">{a.phaseLabel} {item.step}</div>
+                  <div className="font-display text-primary text-2xl mb-2">{item.period}</div>
                   <h3 className="font-display text-3xl md:text-4xl text-white mb-4">{item.title}</h3>
-                  <p className="font-sans text-base md:text-lg text-muted-foreground">{item.desc}</p>
+                  <p className="font-sans text-base md:text-lg text-muted-foreground whitespace-pre-line">{item.description}</p>
                 </div>
               </motion.div>
             ))}

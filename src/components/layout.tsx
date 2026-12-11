@@ -1,21 +1,31 @@
 import { useState, useEffect, useRef } from "react";
 import { Link, useLocation } from "wouter";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Instagram, Mail, MapPin, ChevronDown } from "lucide-react";
+import { Menu, X, Instagram, Mail, MapPin, Link2, Github, Linkedin, ChevronDown, type LucideIcon } from "lucide-react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import { useI18n, type Lang } from "@/lib/i18n";
+import portfolio, { localize } from "@/lib/portfolio-data";
+
+const CONTACT_ICONS: Record<string, LucideIcon> = {
+  email: Mail,
+  instagram: Instagram,
+  github: Github,
+  linkedin: Linkedin,
+  location: MapPin,
+  phone: MapPin,
+};
 
 function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-function FastPubLogo() {
+function PortLogo() {
   return (
     <img
       src={`${import.meta.env.BASE_URL}logo.png`}
-      alt="Fast Pub"
-      className="h-10 w-auto object-contain md:h-12"
+      alt={portfolio.profile.name}
+      className="h-18 w-auto object-contain md:h-12"
     />
   );
 }
@@ -96,7 +106,7 @@ function LangSelector({ mobile = false }: { mobile?: boolean }) {
 /* ── Main Layout ── */
 export function Layout({ children }: { children: React.ReactNode }) {
   const [location] = useLocation();
-  const { t, dir } = useI18n();
+  const { t, dir, lang } = useI18n();
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
@@ -139,7 +149,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
               whileHover={{ y: -2 }}
               transition={{ type: "spring", stiffness: 400, damping: 25 }}
             >
-              <FastPubLogo />
+              <PortLogo />
             </motion.div>
           </Link>
 
@@ -252,7 +262,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
       {/* ── FOOTER ── */}
       <footer className="bg-card border-t border-border mt-32 relative overflow-hidden">
         <div className="absolute -bottom-20 -right-10 text-[20rem] font-display text-background opacity-50 select-none pointer-events-none leading-none">
-          FP
+          AB
         </div>
 
         <div className="max-w-7xl mx-auto px-6 py-20 relative z-10">
@@ -265,8 +275,8 @@ export function Layout({ children }: { children: React.ReactNode }) {
                   <>Let's Create<br /><span className="text-primary">Impact.</span></>
                 )}
               </h2>
-              <p className="text-muted-foreground font-sans max-w-sm text-base md:text-lg">
-                {t.footer.tagline}
+                  <p className="text-muted-foreground font-sans max-w-sm text-base md:text-lg">
+                    {localize(portfolio.profile.hero.subtitle, lang)}
               </p>
             </div>
 
@@ -276,9 +286,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
               </h4>
               <ul className="flex flex-col gap-4 font-sans text-muted-foreground">
                 <li><Link href="/portfolio" className="hover:text-primary transition-colors">{t.footer.links.ourWork}</Link></li>
-                <li><Link href="/about" className="hover:text-primary transition-colors">{t.footer.links.about}</Link></li>
+                <li><Link href="/about" className="hover:text-primary transition-colors">{t.nav.about}</Link></li>
                 <li><Link href="/contact" className="hover:text-primary transition-colors">{t.footer.links.contact}</Link></li>
-                <li><Link href="/order" className="hover:text-primary transition-colors text-primary">{t.footer.links.startOrder}</Link></li>
+                <li><Link href="/order" className="hover:text-primary transition-colors text-primary">{t.nav.startOrder}</Link></li>
               </ul>
             </div>
 
@@ -287,27 +297,25 @@ export function Layout({ children }: { children: React.ReactNode }) {
                 {t.footer.connect}
               </h4>
               <ul className="flex flex-col gap-4 font-sans text-muted-foreground">
-                <li className="flex items-center gap-3">
-                  <Mail size={18} className="text-primary shrink-0" />
-                  <a href="mailto:hello@fastpub.com" className="hover:text-primary transition-colors">hello@fastpub.com</a>
-                </li>
-                <li className="flex items-center gap-3">
-                  <Instagram size={18} className="text-primary shrink-0" />
-                  <a href="https://www.instagram.com/fastpub_" target="_blank" rel="noreferrer" className="hover:text-primary transition-colors">@fastpub_</a>
-                </li>
-                <li className="flex flex-col gap-1 mt-2">
-                  <span className="flex items-center gap-3">
-                    <MapPin size={18} className="text-primary shrink-0" />
-                    <span>Bahia Oran</span>
-                  </span>
-                  <span className="ps-7 text-sm">74 Fellaoucene Bahia, Local 3</span>
-                </li>
+                {portfolio.contacts.filter((item) => item.visible).map((item) => {
+                  const Icon = CONTACT_ICONS[item.id] ?? Link2;
+                  return (
+                    <li key={item.id} className="flex items-center gap-3 min-w-0">
+                      <Icon size={18} className="text-primary shrink-0" />
+                      {item.href ? (
+                        <a href={item.href} target={item.href.startsWith("http") ? "_blank" : undefined} rel={item.href.startsWith("http") ? "noreferrer" : undefined} className="hover:text-primary transition-colors break-all">
+                          {item.value}
+                        </a>
+                      ) : <span className="wrap-break-word">{item.value}</span>}
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           </div>
 
           <div className="mt-20 pt-8 border-t border-border flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-muted-foreground font-sans">
-            <p>© {new Date().getFullYear()} Fast Pub. {t.footer.copyright}</p>
+            <p>© {new Date().getFullYear()} {portfolio.profile.name}. {t.footer.copyright}</p>
             <div className="flex gap-6">
               <a href="#" className="hover:text-primary transition-colors">{t.footer.privacy}</a>
               <a href="#" className="hover:text-primary transition-colors">{t.footer.terms}</a>

@@ -1,18 +1,15 @@
 import { useMutation } from "@tanstack/react-query";
 import { z } from "zod";
 
-// Mocking schema since we have no backend
 export const insertOrderSchema = z.object({
-  customerType: z.enum(["individual", "company"]),
-  fullName: z.string().min(2, "Full name is required"),
-  phone: z.string().min(5, "Valid phone number is required"),
+  fullName: z.string().min(2, "Your name is required"),
   email: z.string().email("Valid email is required"),
-  orderType: z.enum(["product", "logo", "packaging", "custom"]),
-  quantity: z.coerce.number().min(1, "Minimum quantity is 1"),
-  size: z.string().min(1, "Size is required"),
-  surface: z.string().min(1, "Surface type is required"),
-  description: z.string().optional(),
-  deadline: z.string().min(1, "Deadline is required"),
+  company: z.string().optional(),
+  phone: z.string().optional(),
+  projectType: z.enum(["web", "design", "ai", "other"]),
+  brief: z.string().min(10, "Please add a little more detail about the project"),
+  budget: z.string().optional(),
+  timeline: z.string().optional(),
   notes: z.string().optional(),
 });
 
@@ -27,7 +24,7 @@ export function useCreateOrder() {
       // Mock API delay
       await new Promise(resolve => setTimeout(resolve, 1500));
       
-      console.log("[Mock API] Order created:", validated);
+      console.log("[Demo only] Project inquiry preview:", validated);
       
       return {
         id: Math.floor(Math.random() * 10000),

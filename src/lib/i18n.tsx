@@ -11,7 +11,7 @@ export const translations = {
       portfolio: "Portfolio",
       about: "About",
       contact: "Contact",
-      startOrder: "Start Order",
+      startOrder: "Start a Project",
     },
     hero: {
       badge: "Premium Printing Agency",
@@ -183,7 +183,7 @@ export const translations = {
       portfolio: "Portfolio",
       about: "À propos",
       contact: "Contact",
-      startOrder: "Commander",
+      startOrder: "Parler d'un projet",
     },
     hero: {
       badge: "Agence d'Impression Premium",
@@ -355,7 +355,7 @@ export const translations = {
       portfolio: "أعمالنا",
       about: "من نحن",
       contact: "تواصل",
-      startOrder: "ابدأ طلبك",
+      startOrder: "ابدأ مشروعاً",
     },
     hero: {
       badge: "وكالة طباعة متميزة",

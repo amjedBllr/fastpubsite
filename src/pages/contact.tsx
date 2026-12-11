@@ -1,11 +1,26 @@
 import { motion } from "framer-motion";
-import { Mail, Phone, MapPin, Instagram, MessageSquare } from "lucide-react";
+import { Link } from "wouter";
+import { Mail, Phone, MapPin, Instagram, Link2 } from "lucide-react";
 import { Layout } from "@/components/layout";
 import { useI18n } from "@/lib/i18n";
+import portfolio, { localize } from "@/lib/portfolio-data";
+
+const CONTACT_ICONS: Record<string, typeof Mail> = {
+  email: Mail,
+  phone: Phone,
+  location: MapPin,
+  instagram: Instagram,
+  linkedin: Link2,
+  github: Link2,
+  behance: Link2,
+  dribbble: Link2,
+  website: Link2,
+};
 
 export default function Contact() {
-  const { t } = useI18n();
-  const c = t.contact;
+  const { t, lang } = useI18n();
+  const c = portfolio.contactPage;
+  const visibleContacts = portfolio.contacts.filter((item) => item.visible);
 
   return (
     <Layout>
@@ -17,7 +32,7 @@ export default function Contact() {
             initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }}
             className="text-5xl md:text-[6.5rem] font-display uppercase leading-none mb-12 text-foreground"
           >
-            {c.hero} <span className="text-primary">{c.heroHighlight}</span>
+            {localize(c.hero, lang)} <span className="text-primary">{localize(c.heroHighlight, lang)}</span>
           </motion.h1>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-24 mt-20">
@@ -25,68 +40,39 @@ export default function Contact() {
               initial={{ opacity: 0, x: -40 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.2 }}
               className="space-y-8"
             >
-              <div className="bg-card border border-border p-10 rounded-2xl hover:border-primary transition-colors group">
-                <div className="flex items-center gap-6 mb-6">
-                  <div className="w-16 h-16 rounded-full bg-secondary flex items-center justify-center group-hover:bg-primary group-hover:text-background transition-colors text-primary">
-                    <Phone size={28} />
-                  </div>
-                  <div>
-                    <h3 className="font-display text-[1.8rem] md:text-3xl">{c.callTitle}</h3>
-                    <p className="font-sans text-muted-foreground uppercase tracking-widest text-xs font-bold mt-1">{c.callHours}</p>
-                  </div>
-                </div>
-                <div className="space-y-2">
-                  <a href="tel:+213550808081" dir="ltr" className="block font-sans text-xl md:text-2xl hover:text-primary transition-colors">(+213) 550 808 081</a>
-                  <a href="tel:+213550808082" dir="ltr" className="block font-sans text-xl md:text-2xl hover:text-primary transition-colors">(+213) 550 808 082</a>
-                </div>
-              </div>
-
-              <div className="bg-card border border-border p-10 rounded-2xl hover:border-primary transition-colors group">
-                <div className="flex items-center gap-6 mb-6">
-                  <div className="w-16 h-16 rounded-full bg-secondary flex items-center justify-center group-hover:bg-primary group-hover:text-background transition-colors text-primary">
-                    <Mail size={28} />
-                  </div>
-                  <div>
-                    <h3 className="font-display text-[1.8rem] md:text-3xl">{c.emailTitle}</h3>
-                    <p className="font-sans text-muted-foreground uppercase tracking-widest text-xs font-bold mt-1">{c.emailReply}</p>
-                  </div>
-                </div>
-                <a href="mailto:hello@fastpub.com" className="block font-sans text-xl md:text-2xl hover:text-primary transition-colors">hello@fastpub.com</a>
-              </div>
-
-              <div className="grid grid-cols-2 gap-8">
-                <a href="https://wa.me/213550808081" target="_blank" rel="noreferrer" className="bg-[#25D366]/10 border border-[#25D366]/30 p-8 rounded-2xl flex flex-col items-center justify-center gap-4 hover:bg-[#25D366]/20 transition-colors group">
-                  <MessageSquare size={40} className="text-[#25D366] group-hover:scale-110 transition-transform" />
-                  <span className="font-display text-xl md:text-2xl text-[#25D366]">WhatsApp</span>
-                </a>
-                <a href="https://www.instagram.com/fastpub_" target="_blank" rel="noreferrer" className="bg-[#E1306C]/10 border border-[#E1306C]/30 p-8 rounded-2xl flex flex-col items-center justify-center gap-4 hover:bg-[#E1306C]/20 transition-colors group">
-                  <Instagram size={40} className="text-[#E1306C] group-hover:scale-110 transition-transform" />
-                  <span className="font-display text-xl md:text-2xl text-[#E1306C]">fastpub_</span>
-                </a>
-              </div>
+              {visibleContacts.map((item) => {
+                const Icon = CONTACT_ICONS[item.id] ?? Link2;
+                return (
+                  <a
+                    key={item.id}
+                    href={item.href || undefined}
+                    target={item.href.startsWith("http") ? "_blank" : undefined}
+                    rel={item.href.startsWith("http") ? "noreferrer" : undefined}
+                    className="bg-card border border-border p-8 rounded-2xl hover:border-primary transition-colors group flex items-center gap-6"
+                  >
+                    <div className="w-16 h-16 shrink-0 rounded-full bg-secondary flex items-center justify-center group-hover:bg-primary group-hover:text-background transition-colors text-primary">
+                      <Icon size={28} />
+                    </div>
+                    <div className="min-w-0">
+                      <h3 className="font-display text-[1.8rem] md:text-3xl">{item.label}</h3>
+                      <p className="font-sans text-muted-foreground text-sm md:text-base break-all">{item.value}</p>
+                    </div>
+                  </a>
+                );
+              })}
             </motion.div>
 
             <motion.div
               initial={{ opacity: 0, x: 40 }} animate={{ opacity: 1, x: 0 }} transition={{ delay: 0.4 }}
               className="bg-card border border-border rounded-2xl overflow-hidden relative min-h-[500px]"
             >
-              <div className="absolute inset-0 bg-secondary/50 mix-blend-multiply z-10 pointer-events-none" />
-              <iframe
-                title="Fast Pub location map"
-                src="https://www.google.com/maps?q=74%20Fellaoucene%20Bahia%20Oran%20Local%203%20Rond%20Point%20Bahia%20Oran%20Algeria%2031000&z=15&output=embed"
-                className="w-full h-full min-h-[500px]"
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-
+              <div className="absolute inset-0 bg-[linear-gradient(to_right,#80808018_1px,transparent_1px),linear-gradient(to_bottom,#80808018_1px,transparent_1px)] bg-[size:48px_48px]" />
               <div className="absolute bottom-10 left-10 right-10 bg-background/90 backdrop-blur-md border border-border p-8 rounded-xl z-20 shadow-2xl">
-                <div className="flex items-start gap-4">
-                  <MapPin className="text-primary mt-1 flex-shrink-0" size={24} />
-                  <div>
-                    <h4 className="font-display text-[1.8rem] md:text-3xl mb-2">{c.hqTitle}</h4>
-                    <p className="font-sans text-muted-foreground whitespace-pre-line">74 Fellaoucene Bahia, Local 3{"\n"}Rond Point Bahia, Oran</p>
-                  </div>
-                </div>
+                <h4 className="font-display text-[1.8rem] md:text-3xl mb-3">{localize(c.invitation, lang)}</h4>
+                <p className="font-sans text-muted-foreground mb-6">{localize(c.description, lang)}</p>
+                <Link href="/order" className="inline-flex items-center gap-3 px-6 py-3 bg-primary text-primary-foreground font-display text-lg rounded-sm hover:bg-primary/90 transition-colors">
+                  {localize(c.projectButton, lang)}
+                </Link>
               </div>
             </motion.div>
           </div>

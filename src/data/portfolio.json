@@ -1,0 +1,662 @@
+{
+  "profile": {
+    "name": "Amdjed Bellir",
+    "title": {
+      "en": "Web & AI Engineer · Product Designer",
+      "fr": "Ingénieur Web & IA · Product Designer",
+      "ar": "مهندس ويب وذكاء اصطناعي · مصمم منتجات"
+    },
+    "location": {
+      "value": "Constantine, Algeria",
+      "visible": false
+    },
+    "hero": {
+      "badge": {
+        "en": "Web engineering · AI · thoughtful design",
+        "fr": "Ingénierie web · IA · design réfléchi",
+        "ar": "هندسة الويب · الذكاء الاصطناعي · تصميم مدروس"
+      },
+      "line1": {
+        "en": "IDEAS INTO",
+        "fr": "DES IDÉES",
+        "ar": "من الفكرة"
+      },
+      "line2": {
+        "en": "INTELLIGENT",
+        "fr": "EN PRODUITS",
+        "ar": "إلى منتج"
+      },
+      "line3": {
+        "en": "PRODUCTS.",
+        "fr": "INTELLIGENTS.",
+        "ar": "ذكي."
+      },
+      "subtitle": {
+        "en": "I design and build polished web products, then bring in AI where it makes the experience genuinely better. From the first sketch to a working application, I care about every decision in between.",
+        "fr": "Je conçois et développe des produits web soignés, en intégrant l'IA lorsqu'elle améliore réellement l'expérience. Du premier croquis à l'application fonctionnelle, chaque décision compte.",
+        "ar": "أصمم وأطوّر منتجات ويب متقنة، وأوظف الذكاء الاصطناعي عندما يضيف قيمة حقيقية للتجربة. من أول مخطط إلى تطبيق يعمل، أهتم بكل قرار في الطريق."
+      },
+      "marquee": {
+        "en": "WEB ENGINEERING · PRODUCT DESIGN · ARTIFICIAL INTELLIGENCE ·",
+        "fr": "INGÉNIERIE WEB · DESIGN PRODUIT · INTELLIGENCE ARTIFICIELLE ·",
+        "ar": "هندسة الويب · تصميم المنتجات · الذكاء الاصطناعي ·"
+      }
+    }
+  },
+  "capabilities": {
+    "heading": {
+      "en": "WHAT I BRING",
+      "fr": "MES DOMAINES",
+      "ar": "مجالات عملي"
+    },
+    "subtitle": {
+      "en": "A considered mix of engineering, visual craft, and applied AI, shaped around the problem rather than a fixed stack.",
+      "fr": "Un équilibre réfléchi entre ingénierie, sens visuel et IA appliquée, adapté au problème plutôt qu'à une stack figée.",
+      "ar": "مزيج مدروس من الهندسة والحرفة البصرية والذكاء الاصطناعي التطبيقي، يتشكل حسب المشكلة لا حسب أدوات ثابتة."
+    },
+    "items": [
+      {
+        "title": {
+          "en": "Web Engineering",
+          "fr": "Ingénierie Web",
+          "ar": "هندسة الويب"
+        },
+        "desc": {
+          "en": "Full-stack applications built with clear architecture, thoughtful data models, and practical deployment choices. MERN is my usual toolkit, not a limitation.",
+          "fr": "Des applications full-stack conçues avec une architecture claire, des modèles de données réfléchis et des choix de déploiement pragmatiques. MERN est mon outil habituel, pas une limite.",
+          "ar": "تطبيقات متكاملة ببنية واضحة ونماذج بيانات مدروسة وخيارات نشر عملية. MERN هو خياري المعتاد، وليس حدًا لما أستطيع بناءه."
+        },
+        "useCase": {
+          "en": "From product thinking and database design to the interface, API, and deployment plan.",
+          "fr": "De la réflexion produit et la conception des données à l'interface, l'API et le déploiement.",
+          "ar": "من تصور المنتج وتصميم قاعدة البيانات إلى الواجهة وواجهة API وخطة النشر."
+        },
+        "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=900&q=80"
+      },
+      {
+        "title": {
+          "en": "UI/UX Design",
+          "fr": "Design UI/UX",
+          "ar": "تصميم UI/UX"
+        },
+        "desc": {
+          "en": "Interfaces shaped around real workflows, with a designer's eye for hierarchy, detail, and a coherent visual system. I work directly in Figma.",
+          "fr": "Des interfaces pensées pour de vrais usages, avec un regard de designer sur la hiérarchie, le détail et la cohérence visuelle. Je travaille directement sur Figma.",
+          "ar": "واجهات مصممة لسير العمل الحقيقي، بعين تهتم بالتسلسل البصري والتفاصيل والنظام البصري المتماسك. أعمل مباشرة على Figma."
+        },
+        "useCase": {
+          "en": "Research, flows, wireframes, polished screens, and implementation-aware design decisions.",
+          "fr": "Recherche, parcours, wireframes, écrans finalisés et décisions de design pensées pour le développement.",
+          "ar": "بحث وتدفقات استخدام ومخططات أولية وواجهات نهائية وقرارات تصميم تراعي التنفيذ."
+        },
+        "image": "https://images.unsplash.com/photo-1558655146-d09347e92766?w=900&q=80"
+      },
+      {
+        "title": {
+          "en": "AI & Machine Learning",
+          "fr": "IA & Machine Learning",
+          "ar": "الذكاء الاصطناعي وتعلم الآلة"
+        },
+        "desc": {
+          "en": "Applied machine learning across deep learning, computer vision, NLP, and reinforcement learning, grounded in a master's degree in AI and Data Science.",
+          "fr": "Du machine learning appliqué en deep learning, vision par ordinateur, NLP et apprentissage par renforcement, avec un master en IA et Data Science.",
+          "ar": "تعلم آلة تطبيقي يشمل التعلم العميق والرؤية الحاسوبية ومعالجة اللغة والتعلم المعزز، مدعومًا بماجستير في الذكاء الاصطناعي وعلوم البيانات."
+        },
+        "useCase": {
+          "en": "Computer vision, language technologies for underrepresented languages, and practical predictive models.",
+          "fr": "Vision par ordinateur, technologies linguistiques pour les langues peu représentées et modèles prédictifs utiles.",
+          "ar": "الرؤية الحاسوبية وتقنيات اللغة للغات قليلة التمثيل والنماذج التنبؤية العملية."
+        },
+        "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=900&q=80"
+      }
+    ]
+  },
+  "approach": {
+    "heading": {
+      "en": "HOW I\nTHINK",
+      "fr": "MA FAÇON\nDE PENSER",
+      "ar": "كيف\nأفكر"
+    },
+    "items": [
+      {
+        "title": {
+          "en": "Design is part of the engineering",
+          "fr": "Le design fait partie de l'ingénierie",
+          "ar": "التصميم جزء من الهندسة"
+        },
+        "desc": {
+          "en": "I started professionally as a web designer, and that still shapes how I build: clear hierarchy, considered details, and interfaces that feel as good as they work.",
+          "fr": "J'ai commencé professionnellement comme web designer, et cela guide encore ma manière de construire : hiérarchie claire, détails soignés et interfaces aussi agréables qu'efficaces.",
+          "ar": "بدأت مسيرتي المهنية كمصمم ويب، وما زال ذلك يوجّه طريقة بنائي: تسلسل واضح وتفاصيل مدروسة وواجهات مريحة وفعالة."
+        }
+      },
+      {
+        "title": {
+          "en": "Architecture before implementation",
+          "fr": "L'architecture avant l'implémentation",
+          "ar": "البنية قبل التنفيذ"
+        },
+        "desc": {
+          "en": "I think through the software, data, and deployment shape early, so the chosen tools fit the requirements and the product can grow without unnecessary complexity.",
+          "fr": "Je réfléchis tôt à l'architecture logicielle, aux données et au déploiement, pour choisir des outils adaptés et permettre au produit d'évoluer sans complexité inutile.",
+          "ar": "أفكر مبكرًا في بنية البرمجيات والبيانات والنشر، لأختار أدوات تناسب المتطلبات وتسمح للمنتج بالنمو دون تعقيد غير ضروري."
+        }
+      },
+      {
+        "title": {
+          "en": "AI with a job to do",
+          "fr": "Une IA avec un vrai rôle",
+          "ar": "ذكاء اصطناعي له غاية"
+        },
+        "desc": {
+          "en": "I explore the right level of intelligence for the problem, from straightforward machine learning to deep learning, rather than adding AI for its own sake.",
+          "fr": "Je cherche le bon niveau d'intelligence pour chaque problème, du machine learning classique au deep learning, sans ajouter de l'IA pour elle-même.",
+          "ar": "أبحث عن مستوى الذكاء المناسب للمشكلة، من تعلم الآلة التقليدي إلى التعلم العميق، دون إضافة الذكاء الاصطناعي لمجرد الإضافة."
+        }
+      }
+    ]
+  },
+  "about": {
+    "headingSize": "text-5xl md:text-[7rem]",
+    "heroLine1": {
+      "en": "A LITTLE",
+      "fr": "UN PEU",
+      "ar": "قليل"
+    },
+    "heroLine2": {
+      "en": "ABOUT ME.",
+      "fr": "À MON SUJET.",
+      "ar": "عني."
+    },
+    "mission": {
+      "en": "ENGINEER, DESIGNER, CURIOUS BY DEFAULT",
+      "fr": "INGÉNIEUR, DESIGNER, TOUJOURS CURIEUX",
+      "ar": "مهندس ومصمم وفضولي بطبعي"
+    },
+    "paragraphs": [
+      {
+        "en": "I'm Amdjed, a web and AI engineer who enjoys taking an idea from an early sketch to a product people can actually use. I bring software engineering, interface design, and applied machine learning into the same conversation.",
+        "fr": "Je suis Amdjed, ingénieur web et IA. J'aime accompagner une idée du premier croquis jusqu'à un produit réellement utilisable, en réunissant ingénierie logicielle, design d'interface et machine learning appliqué.",
+        "ar": "أنا أمجد، مهندس ويب وذكاء اصطناعي. أستمتع بتحويل الفكرة من مخطط أولي إلى منتج يستخدمه الناس فعلًا، جامعًا بين هندسة البرمجيات وتصميم الواجهات وتعلم الآلة التطبيقي."
+      },
+      {
+        "en": "I hold a master's degree in Artificial Intelligence and Data Science and a bachelor's degree in Information Technology from the University of Constantine 2. My AI work is especially drawn to deep learning and computer vision, alongside NLP and other machine-learning approaches.",
+        "fr": "Je suis titulaire d'un master en Intelligence Artificielle et Data Science et d'une licence en Technologies de l'Information de l'Université Constantine 2. En IA, je m'intéresse particulièrement au deep learning et à la vision par ordinateur, ainsi qu'au NLP et à d'autres approches de machine learning.",
+        "ar": "أحمل شهادة ماجستير في الذكاء الاصطناعي وعلوم البيانات وشهادة ليسانس في تكنولوجيا المعلومات من جامعة قسنطينة 2. يتركز اهتمامي في الذكاء الاصطناعي على التعلم العميق والرؤية الحاسوبية، إلى جانب معالجة اللغة وأساليب تعلم الآلة الأخرى."
+      }
+    ],
+    "stat1Value": "2",
+    "stat1Label": {
+      "en": "University degrees",
+      "fr": "Diplômes universitaires",
+      "ar": "شهادتان جامعيتان"
+    },
+    "stat2Value": "5",
+    "stat2Label": {
+      "en": "Years of university study",
+      "fr": "Années d'études universitaires",
+      "ar": "سنوات من الدراسة الجامعية"
+    },
+    "journeyTitle": {
+      "en": "EDUCATION & RESEARCH",
+      "fr": "FORMATION & RECHERCHE",
+      "ar": "الدراسة والبحث"
+    },
+    "journeySubtitle": {
+      "en": "The foundations behind the way I design and build.",
+      "fr": "Les bases qui nourrissent ma façon de concevoir et de construire.",
+      "ar": "الأسس التي تشكل طريقتي في التصميم والبناء."
+    }
+  },
+  "education": [
+    {
+      "id": "masters-ai-data-science",
+      "visible": true,
+      "period": "2024–2026",
+      "degree": {
+        "en": "Master's Degree in Artificial Intelligence and Data Science",
+        "fr": "Master en Intelligence Artificielle et Data Science",
+        "ar": "ماجستير في الذكاء الاصطناعي وعلوم البيانات"
+      },
+      "institution": {
+        "en": "University of Constantine 2 · Faculty of New Technologies of Information and Communication (NTIC)",
+        "fr": "Université Constantine 2 · Faculté des nouvelles technologies de l'information et de la communication (NTIC)",
+        "ar": "جامعة قسنطينة 2 · كلية تكنولوجيات الاتصال والإعلام الجديدة (NTIC)"
+      },
+      "description": {
+        "en": "Advanced study in artificial intelligence and data science, with a particular interest in deep learning and computer vision.",
+        "fr": "Études avancées en intelligence artificielle et data science, avec un intérêt particulier pour le deep learning et la vision par ordinateur.",
+        "ar": "دراسة متقدمة في الذكاء الاصطناعي وعلوم البيانات، مع اهتمام خاص بالتعلم العميق والرؤية الحاسوبية."
+      }
+    },
+    {
+      "id": "bachelors-information-technology",
+      "visible": true,
+      "period": "2021–2024",
+      "degree": {
+        "en": "Bachelor's Degree in Information Technology",
+        "fr": "Licence en Technologies de l'Information",
+        "ar": "ليسانس في تكنولوجيا المعلومات"
+      },
+      "institution": {
+        "en": "University of Constantine 2 · Faculty of New Technologies of Information and Communication (NTIC)",
+        "fr": "Université Constantine 2 · Faculté des nouvelles technologies de l'information et de la communication (NTIC)",
+        "ar": "جامعة قسنطينة 2 · كلية تكنولوجيات الاتصال والإعلام الجديدة (NTIC)"
+      },
+      "description": {
+        "en": "Three years of undergraduate study in information technology, building a broad foundation in computing and software.",
+        "fr": "Trois années d'études en technologies de l'information, avec des bases solides en informatique et en logiciel.",
+        "ar": "ثلاث سنوات من الدراسة الجامعية في تكنولوجيا المعلومات، لبناء أساس واسع في الحوسبة والبرمجيات."
+      }
+    }
+  ],
+  "experience": [
+    {
+      "id": "freelance-web-design",
+      "kind": "Freelance",
+      "visible": false,
+      "title": { "en": "", "fr": "", "ar": "" },
+      "organization": { "en": "", "fr": "", "ar": "" },
+      "period": "",
+      "description": { "en": "", "fr": "", "ar": "" }
+    },
+    {
+      "id": "internship",
+      "kind": "Internship",
+      "visible": false,
+      "title": { "en": "", "fr": "", "ar": "" },
+      "organization": { "en": "", "fr": "", "ar": "" },
+      "period": "",
+      "description": { "en": "", "fr": "", "ar": "" }
+    },
+    {
+      "id": "conference-and-publication",
+      "kind": "Research",
+      "visible": false,
+      "title": { "en": "", "fr": "", "ar": "" },
+      "organization": { "en": "", "fr": "", "ar": "" },
+      "period": "",
+      "description": { "en": "", "fr": "", "ar": "" },
+      "publicationStatus": "in preparation"
+    }
+  ],
+  "availability": {
+    "visible": false,
+    "heading": {
+      "en": "WHAT I'M OPEN TO",
+      "fr": "MES OPPORTUNITÉS",
+      "ar": "الفرص التي أرحب بها"
+    },
+    "roles": {
+      "options": [
+        { "id": "full-time", "label": { "en": "Full-time roles", "fr": "Postes à temps plein", "ar": "وظائف بدوام كامل" } },
+        { "id": "freelance", "label": { "en": "Freelance projects", "fr": "Projets freelance", "ar": "مشاريع عمل حر" } },
+        { "id": "contract", "label": { "en": "Contract work", "fr": "Missions contractuelles", "ar": "عقود عمل" } },
+        { "id": "collaboration", "label": { "en": "Collaborations", "fr": "Collaborations", "ar": "تعاونات" } },
+        { "id": "research", "label": { "en": "Research opportunities", "fr": "Opportunités de recherche", "ar": "فرص بحثية" } }
+      ],
+      "selected": []
+    },
+    "workModes": {
+      "options": [
+        { "id": "remote", "label": { "en": "Remote", "fr": "À distance", "ar": "عن بُعد" } },
+        { "id": "hybrid", "label": { "en": "Hybrid", "fr": "Hybride", "ar": "هجين" } },
+        { "id": "onsite", "label": { "en": "On-site", "fr": "Sur site", "ar": "حضوري" } },
+        { "id": "international", "label": { "en": "International opportunities", "fr": "Opportunités internationales", "ar": "فرص دولية" } }
+      ],
+      "selected": []
+    },
+    "note": {
+      "en": "",
+      "fr": "",
+      "ar": ""
+    }
+  },
+  "callToAction": {
+    "heading": {
+      "en": "LET'S BUILD",
+      "fr": "CONSTRUISONS",
+      "ar": "لنبنِ"
+    },
+    "highlight": {
+      "en": "SOMETHING USEFUL.",
+      "fr": "QUELQUE CHOSE D'UTILE.",
+      "ar": "شيئًا مفيدًا."
+    }
+  },
+  "contacts": [
+    { "id": "email", "label": "Email", "value": "your.email@example.com", "href": "mailto:your.email@example.com", "visible": true },
+    { "id": "linkedin", "label": "LinkedIn", "value": "https://www.linkedin.com/in/your-username", "href": "https://www.linkedin.com/in/your-username", "visible": false },
+    { "id": "github", "label": "GitHub", "value": "https://github.com/your-username", "href": "https://github.com/your-username", "visible": true },
+    { "id": "instagram", "label": "Instagram", "value": "https://www.instagram.com/your-username", "href": "https://www.instagram.com/your-username", "visible": false },
+    { "id": "behance", "label": "Behance", "value": "https://www.behance.net/your-username", "href": "https://www.behance.net/your-username", "visible": false },
+    { "id": "dribbble", "label": "Dribbble", "value": "https://dribbble.com/your-username", "href": "https://dribbble.com/your-username", "visible": false },
+    { "id": "x", "label": "X", "value": "https://x.com/your-username", "href": "https://x.com/your-username", "visible": false },
+    { "id": "youtube", "label": "YouTube", "value": "https://www.youtube.com/@your-username", "href": "https://www.youtube.com/@your-username", "visible": false },
+    { "id": "whatsapp", "label": "WhatsApp", "value": "https://wa.me/213000000000", "href": "https://wa.me/213000000000", "visible": false },
+    { "id": "phone", "label": "Phone", "value": "+213 000 000 000", "href": "tel:+213000000000", "visible": false },
+    { "id": "website", "label": "Website", "value": "https://your-domain.example", "href": "https://your-domain.example", "visible": false },
+    { "id": "location", "label": "Location", "value": "Constantine, Algeria", "href": "", "visible": false },
+    { "id": "kaggle", "label": "Kaggle", "value": "https://www.kaggle.com/your-username", "href": "https://www.kaggle.com/your-username", "visible": false },
+    { "id": "huggingface", "label": "Hugging Face", "value": "https://huggingface.co/your-username", "href": "https://huggingface.co/your-username", "visible": false },
+    { "id": "scholar", "label": "Google Scholar", "value": "https://scholar.google.com/citations?user=your-id", "href": "https://scholar.google.com/citations?user=your-id", "visible": false },
+    { "id": "researchgate", "label": "ResearchGate", "value": "https://www.researchgate.net/profile/Your-Name", "href": "https://www.researchgate.net/profile/Your-Name", "visible": false },
+    { "id": "orcid", "label": "ORCID", "value": "https://orcid.org/0000-0000-0000-0000", "href": "https://orcid.org/0000-0000-0000-0000", "visible": false }
+  ],
+  "contactPage": {
+    "hero": {
+      "en": "LET'S",
+      "fr": "ON EN",
+      "ar": "لنت"
+    },
+    "heroHighlight": {
+      "en": "TALK.",
+      "fr": "PARLE.",
+      "ar": "حدث."
+    },
+    "invitation": {
+      "en": "Have a thoughtful project in mind?",
+      "fr": "Vous avez un projet qui vous tient à cœur ?",
+      "ar": "هل لديك مشروع يستحق الاهتمام؟"
+    },
+    "description": {
+      "en": "Tell me what you're working on. Share a brief through the project form and I'll get back to you.",
+      "fr": "Parlez-moi de votre projet. Envoyez un brief via le formulaire et je vous répondrai.",
+      "ar": "أخبرني عن مشروعك. أرسل التفاصيل عبر نموذج المشروع وسأعاود التواصل معك."
+    },
+    "projectButton": {
+      "en": "Send a project brief",
+      "fr": "Envoyer un brief projet",
+      "ar": "أرسل تفاصيل المشروع"
+    }
+  },
+  "inquiry": {
+    "hero": {
+      "en": "LET'S BUILD",
+      "fr": "PARLONS DE",
+      "ar": "لنبنِ"
+    },
+    "heroHighlight": {
+      "en": "A PROJECT.",
+      "fr": "VOTRE PROJET.",
+      "ar": "مشروعًا."
+    },
+    "subtitle": {
+      "en": "Share a little about what you have in mind. The form is a front-end demo for now and does not send or store your inquiry.",
+      "fr": "Présentez brièvement votre idée. Le formulaire est une démonstration front-end et n'envoie ni ne stocke votre demande.",
+      "ar": "شارك نبذة عن فكرتك. النموذج تجريبي حاليًا ولا يرسل طلبك أو يخزنه."
+    },
+    "step1": {
+      "en": "1. A way to reach you",
+      "fr": "1. Vos coordonnées",
+      "ar": "1. كيف أتواصل معك"
+    },
+    "fullName": { "en": "Your name", "fr": "Votre nom", "ar": "اسمك" },
+    "fullNamePlaceholder": { "en": "Name", "fr": "Nom", "ar": "الاسم" },
+    "company": { "en": "Company (optional)", "fr": "Entreprise (facultatif)", "ar": "الشركة (اختياري)" },
+    "companyPlaceholder": { "en": "Company or team", "fr": "Entreprise ou équipe", "ar": "الشركة أو الفريق" },
+    "email": { "en": "Email address", "fr": "Adresse e-mail", "ar": "البريد الإلكتروني" },
+    "emailPlaceholder": { "en": "you@example.com", "fr": "vous@example.com", "ar": "you@example.com" },
+    "phone": { "en": "Phone (optional)", "fr": "Téléphone (facultatif)", "ar": "الهاتف (اختياري)" },
+    "phonePlaceholder": { "en": "+213 ...", "fr": "+213 ...", "ar": "+213 ..." },
+    "step2": { "en": "2. The project", "fr": "2. Le projet", "ar": "2. المشروع" },
+    "projectType": { "en": "What are you looking to build?", "fr": "Quel type de projet souhaitez-vous ?", "ar": "ما نوع المشروع الذي تريد بناءه؟" },
+    "projectTypes": [
+      { "value": "web", "label": { "en": "Web application", "fr": "Application web", "ar": "تطبيق ويب" } },
+      { "value": "design", "label": { "en": "Product / UI design", "fr": "Design produit / UI", "ar": "تصميم منتج أو واجهة" } },
+      { "value": "ai", "label": { "en": "AI / machine learning", "fr": "IA / machine learning", "ar": "ذكاء اصطناعي / تعلم آلة" } },
+      { "value": "other", "label": { "en": "Something else", "fr": "Autre", "ar": "شيء آخر" } }
+    ],
+    "brief": { "en": "Project brief", "fr": "Description du projet", "ar": "وصف المشروع" },
+    "briefPlaceholder": {
+      "en": "What are you trying to solve? Who is it for? What would a good outcome look like?",
+      "fr": "Quel problème souhaitez-vous résoudre ? Pour qui ? À quoi ressemblerait un bon résultat ?",
+      "ar": "ما المشكلة التي تريد حلها؟ ولمن؟ وكيف تبدو النتيجة الجيدة؟"
+    },
+    "budget": { "en": "Budget range (optional)", "fr": "Budget estimé (facultatif)", "ar": "نطاق الميزانية (اختياري)" },
+    "budgetPlaceholder": { "en": "e.g. 500–1,000 USD", "fr": "ex. 500–1 000 USD", "ar": "مثال: 500–1000 دولار" },
+    "timeline": { "en": "Ideal timeline (optional)", "fr": "Calendrier souhaité (facultatif)", "ar": "المدة المتوقعة (اختياري)" },
+    "timelineOptions": [
+      { "value": "flexible", "label": { "en": "Flexible", "fr": "Flexible", "ar": "مرن" } },
+      { "value": "soon", "label": { "en": "As soon as possible", "fr": "Dès que possible", "ar": "في أقرب وقت" } },
+      { "value": "month", "label": { "en": "Within a month", "fr": "Dans le mois", "ar": "خلال شهر" } },
+      { "value": "three-months", "label": { "en": "Within three months", "fr": "Dans les trois mois", "ar": "خلال ثلاثة أشهر" } }
+    ],
+    "step3": { "en": "3. Helpful extras", "fr": "3. Informations utiles", "ar": "3. تفاصيل إضافية" },
+    "references": { "en": "Reference images (optional)", "fr": "Images de référence (facultatif)", "ar": "صور مرجعية (اختياري)" },
+    "referencesCta": { "en": "Choose images or drop them here", "fr": "Choisissez des images ou déposez-les ici", "ar": "اختر صورًا أو أفلتها هنا" },
+    "referencesNote": { "en": "Image previews only in this demo; files are not uploaded.", "fr": "Aperçu uniquement dans cette démo ; les fichiers ne sont pas envoyés.", "ar": "معاينة فقط في هذا النموذج؛ لا يتم رفع الملفات." },
+    "notes": { "en": "Anything else? (optional)", "fr": "Autre chose ? (facultatif)", "ar": "هل هناك تفاصيل أخرى؟ (اختياري)" },
+    "notesPlaceholder": { "en": "Links, constraints, or anything else that would help.", "fr": "Liens, contraintes ou toute autre information utile.", "ar": "روابط أو قيود أو أي معلومات قد تساعد." },
+    "submitNote": { "en": "Demo only. Your inquiry will not be sent.", "fr": "Démo uniquement. Votre demande ne sera pas envoyée.", "ar": "نموذج تجريبي فقط. لن يتم إرسال طلبك." },
+    "submit": { "en": "Review inquiry", "fr": "Prévisualiser la demande", "ar": "معاينة الطلب" },
+    "submitting": { "en": "Preparing...", "fr": "Préparation...", "ar": "جارٍ التحضير..." },
+    "successTitle": { "en": "Demo preview ready", "fr": "Aperçu de démonstration prêt", "ar": "معاينة النموذج جاهزة" },
+    "successMsg": {
+      "en": "This was only a local demo. Your inquiry and images were not sent or saved.",
+      "fr": "Ceci était une démonstration locale. Votre demande et vos images n'ont pas été envoyées ni enregistrées.",
+      "ar": "كانت هذه معاينة محلية فقط. لم يتم إرسال طلبك أو صورك أو حفظها."
+    },
+    "submitAnother": { "en": "Edit inquiry", "fr": "Modifier la demande", "ar": "تعديل الطلب" }
+  },
+  "projectsPage": {
+    "hero": {
+      "en": "SELECTED",
+      "fr": "PROJETS",
+      "ar": "أعمال"
+    },
+    "heroHighlight": {
+      "en": "WORK",
+      "fr": "CHOISIS",
+      "ar": "مختارة"
+    },
+    "subtitle": {
+      "en": "A selection of web products, interface design, and applied AI projects. Each one starts with a problem worth solving.",
+      "fr": "Une sélection de produits web, de design d'interface et de projets d'IA appliquée. Chaque projet commence par un problème à résoudre.",
+      "ar": "مجموعة من منتجات الويب وتصميم الواجهات ومشاريع الذكاء الاصطناعي التطبيقي. يبدأ كل مشروع بمشكلة تستحق الحل."
+    },
+    "all": {
+      "en": "All",
+      "fr": "Tout",
+      "ar": "الكل"
+    },
+    "viewProject": {
+      "en": "View project",
+      "fr": "Voir le projet",
+      "ar": "عرض المشروع"
+    },
+    "empty": {
+      "en": "Projects are taking shape.",
+      "fr": "Les projets prennent forme.",
+      "ar": "المشاريع قيد الإعداد."
+    },
+    "emptyHint": {
+      "en": "New work will appear here soon.",
+      "fr": "De nouveaux projets apparaîtront bientôt ici.",
+      "ar": "ستظهر أعمال جديدة هنا قريبًا."
+    }
+  },
+  "projectLabels": {
+    "category": { "en": "Category", "fr": "Catégorie", "ar": "الفئة" },
+    "challenge": { "en": "The challenge", "fr": "Le défi", "ar": "التحدي" },
+    "approach": { "en": "The approach", "fr": "L'approche", "ar": "النهج" },
+    "outcome": { "en": "The outcome", "fr": "Le résultat", "ar": "النتيجة" },
+    "role": { "en": "Role", "fr": "Rôle", "ar": "الدور" },
+    "period": { "en": "Period", "fr": "Période", "ar": "الفترة" },
+    "collaborators": { "en": "Collaborators", "fr": "Collaborateurs", "ar": "المتعاونون" },
+    "stack": { "en": "Tools & technologies", "fr": "Outils & technologies", "ar": "الأدوات والتقنيات" },
+    "gallery": { "en": "Project gallery", "fr": "Galerie du projet", "ar": "معرض المشروع" },
+    "demo": { "en": "Live demo", "fr": "Démo en ligne", "ar": "عرض مباشر" },
+    "source": { "en": "Source code", "fr": "Code source", "ar": "الشيفرة المصدرية" }
+  },
+  "projects": [
+    {
+      "id": "project-01",
+      "published": true,
+      "featured": true,
+      "categoryKey": "web",
+      "title": { "en": "Web Product Placeholder", "fr": "Projet de produit web", "ar": "مشروع منتج ويب" },
+      "category": { "en": "Web Engineering", "fr": "Ingénierie Web", "ar": "هندسة الويب" },
+      "coverImage": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
+      "imageHue": 165,
+      "summary": { "en": "Replace this with a one-sentence overview of the product and who it serves.", "fr": "Remplacez ce texte par une phrase présentant le produit et son public.", "ar": "استبدل هذا بملخص قصير للمنتج والفئة التي يخدمها." },
+      "challenge": { "en": "Placeholder: describe the user problem and project context.", "fr": "Espace réservé : décrivez le problème utilisateur et le contexte.", "ar": "نص مؤقت: اشرح مشكلة المستخدم وسياق المشروع." },
+      "approach": { "en": "Placeholder: explain your architecture, design decisions, and implementation.", "fr": "Espace réservé : expliquez l'architecture, les choix de conception et l'implémentation.", "ar": "نص مؤقت: اشرح البنية وقرارات التصميم وطريقة التنفيذ." },
+      "outcome": { "en": "Placeholder: add the result, impact, or lessons learned.", "fr": "Espace réservé : ajoutez le résultat, l'impact ou les enseignements.", "ar": "نص مؤقت: أضف النتيجة أو الأثر أو ما تعلمته." },
+      "role": "",
+      "period": "",
+      "collaborators": "",
+      "stack": [],
+      "gallery": [],
+      "demoUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "project-02",
+      "published": true,
+      "featured": true,
+      "categoryKey": "uiux",
+      "title": { "en": "UI/UX Design Placeholder", "fr": "Projet de design UI/UX", "ar": "مشروع تصميم UI/UX" },
+      "category": { "en": "UI/UX Design", "fr": "Design UI/UX", "ar": "تصميم UI/UX" },
+      "coverImage": "https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1200&q=80",
+      "imageHue": 280,
+      "summary": { "en": "Replace this with a short introduction to the interface or product experience.", "fr": "Remplacez ce texte par une courte présentation de l'interface ou de l'expérience.", "ar": "استبدل هذا بتعريف موجز بالواجهة أو تجربة المنتج." },
+      "challenge": { "en": "Placeholder: describe the audience, needs, and design challenge.", "fr": "Espace réservé : décrivez le public, ses besoins et le défi de conception.", "ar": "نص مؤقت: اشرح الجمهور واحتياجاته وتحدي التصميم." },
+      "approach": { "en": "Placeholder: add the research, user flows, visual direction, and design decisions.", "fr": "Espace réservé : ajoutez la recherche, les parcours, la direction visuelle et les choix de design.", "ar": "نص مؤقت: أضف البحث وتدفقات الاستخدام والاتجاه البصري وقرارات التصميم." },
+      "outcome": { "en": "Placeholder: describe what improved or what the final design enabled.", "fr": "Espace réservé : décrivez les améliorations ou ce que le design final a rendu possible.", "ar": "نص مؤقت: اشرح ما تحسن أو ما أتاحه التصميم النهائي." },
+      "role": "",
+      "period": "",
+      "collaborators": "",
+      "stack": [],
+      "gallery": [],
+      "demoUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "project-03",
+      "published": true,
+      "featured": true,
+      "categoryKey": "ai",
+      "title": { "en": "Computer Vision Placeholder", "fr": "Projet de vision par ordinateur", "ar": "مشروع رؤية حاسوبية" },
+      "category": { "en": "Artificial Intelligence", "fr": "Intelligence Artificielle", "ar": "الذكاء الاصطناعي" },
+      "coverImage": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80",
+      "imageHue": 42,
+      "summary": { "en": "Replace this with a brief description of the vision task and its intended use.", "fr": "Remplacez ce texte par une brève description de la tâche de vision et de son usage.", "ar": "استبدل هذا بوصف موجز لمهمة الرؤية الحاسوبية واستخدامها." },
+      "challenge": { "en": "Placeholder: explain the visual problem, data, and constraints.", "fr": "Espace réservé : expliquez le problème visuel, les données et les contraintes.", "ar": "نص مؤقت: اشرح المشكلة البصرية والبيانات والقيود." },
+      "approach": { "en": "Placeholder: describe the model or algorithm and how you evaluated it.", "fr": "Espace réservé : décrivez le modèle ou l'algorithme et son évaluation.", "ar": "نص مؤقت: صف النموذج أو الخوارزمية وكيفية تقييمها." },
+      "outcome": { "en": "Placeholder: add key findings, metrics, or practical limitations.", "fr": "Espace réservé : ajoutez les résultats, métriques ou limites pratiques.", "ar": "نص مؤقت: أضف النتائج أو المقاييس أو القيود العملية." },
+      "role": "",
+      "period": "",
+      "collaborators": "",
+      "stack": [],
+      "gallery": [],
+      "demoUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "project-04",
+      "published": true,
+      "featured": true,
+      "categoryKey": "ai",
+      "title": { "en": "Language AI Placeholder", "fr": "Projet d'IA linguistique", "ar": "مشروع ذكاء اصطناعي لغوي" },
+      "category": { "en": "Artificial Intelligence", "fr": "Intelligence Artificielle", "ar": "الذكاء الاصطناعي" },
+      "coverImage": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80",
+      "imageHue": 195,
+      "summary": { "en": "Replace this with a short overview of the language or NLP problem you explored.", "fr": "Remplacez ce texte par une courte présentation du problème linguistique ou NLP étudié.", "ar": "استبدل هذا بنبذة عن مشكلة اللغة أو معالجة النصوص التي درستها." },
+      "challenge": { "en": "Placeholder: describe the language, task, and data challenge.", "fr": "Espace réservé : décrivez la langue, la tâche et les enjeux liés aux données.", "ar": "نص مؤقت: اشرح اللغة والمهمة وتحدي البيانات." },
+      "approach": { "en": "Placeholder: explain data preparation, modeling, and evaluation.", "fr": "Espace réservé : expliquez la préparation des données, la modélisation et l'évaluation.", "ar": "نص مؤقت: اشرح إعداد البيانات والنمذجة والتقييم." },
+      "outcome": { "en": "Placeholder: add the result and any language-specific insight.", "fr": "Espace réservé : ajoutez le résultat et les observations propres à la langue.", "ar": "نص مؤقت: أضف النتيجة وأي ملاحظات خاصة باللغة." },
+      "role": "",
+      "period": "",
+      "collaborators": "",
+      "stack": [],
+      "gallery": [],
+      "demoUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "project-05",
+      "published": true,
+      "featured": false,
+      "categoryKey": "web",
+      "title": { "en": "Full-Stack Application Placeholder", "fr": "Projet d'application full-stack", "ar": "مشروع تطبيق متكامل" },
+      "category": { "en": "Web Engineering", "fr": "Ingénierie Web", "ar": "هندسة الويب" },
+      "coverImage": "https://images.unsplash.com/photo-1522542550221-31fd19575a2d?auto=format&fit=crop&w=1200&q=80",
+      "imageHue": 100,
+      "summary": { "en": "Placeholder: add the product summary and intended audience.", "fr": "Espace réservé : ajoutez le résumé du produit et son public.", "ar": "نص مؤقت: أضف ملخص المنتج والجمهور المستهدف." },
+      "challenge": { "en": "Placeholder: describe the problem and constraints.", "fr": "Espace réservé : décrivez le problème et les contraintes.", "ar": "نص مؤقت: اشرح المشكلة والقيود." },
+      "approach": { "en": "Placeholder: add architecture, data modeling, and implementation details.", "fr": "Espace réservé : ajoutez l'architecture, la modélisation des données et l'implémentation.", "ar": "نص مؤقت: أضف البنية ونمذجة البيانات وتفاصيل التنفيذ." },
+      "outcome": { "en": "Placeholder: add the result or impact.", "fr": "Espace réservé : ajoutez le résultat ou l'impact.", "ar": "نص مؤقت: أضف النتيجة أو الأثر." },
+      "role": "",
+      "period": "",
+      "collaborators": "",
+      "stack": [],
+      "gallery": [],
+      "demoUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "project-06",
+      "published": true,
+      "featured": false,
+      "categoryKey": "uiux",
+      "title": { "en": "Dashboard UI/UX Placeholder", "fr": "Projet UI/UX de tableau de bord", "ar": "مشروع UI/UX للوحة معلومات" },
+      "category": { "en": "UI/UX Design", "fr": "Design UI/UX", "ar": "تصميم UI/UX" },
+      "coverImage": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80",
+      "imageHue": 330,
+      "summary": { "en": "Placeholder: introduce the interface and the people who use it.", "fr": "Espace réservé : présentez l'interface et ses utilisateurs.", "ar": "نص مؤقت: عرّف بالواجهة والأشخاص الذين يستخدمونها." },
+      "challenge": { "en": "Placeholder: explain the workflow or usability problem.", "fr": "Espace réservé : expliquez le problème de parcours ou d'utilisabilité.", "ar": "نص مؤقت: اشرح مشكلة سير العمل أو سهولة الاستخدام." },
+      "approach": { "en": "Placeholder: add your research, layout, and interaction choices.", "fr": "Espace réservé : ajoutez votre recherche, la mise en page et les interactions.", "ar": "نص مؤقت: أضف البحث والتخطيط واختيارات التفاعل." },
+      "outcome": { "en": "Placeholder: describe the final experience or result.", "fr": "Espace réservé : décrivez l'expérience finale ou le résultat.", "ar": "نص مؤقت: صف التجربة النهائية أو النتيجة." },
+      "role": "",
+      "period": "",
+      "collaborators": "",
+      "stack": [],
+      "gallery": [],
+      "demoUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "project-07",
+      "published": true,
+      "featured": false,
+      "categoryKey": "ai",
+      "title": { "en": "Vision Research Placeholder", "fr": "Projet de recherche en vision", "ar": "مشروع بحث في الرؤية الحاسوبية" },
+      "category": { "en": "Artificial Intelligence", "fr": "Intelligence Artificielle", "ar": "الذكاء الاصطناعي" },
+      "coverImage": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80",
+      "imageHue": 18,
+      "summary": { "en": "Placeholder: summarize the research question and its application.", "fr": "Espace réservé : résumez la question de recherche et son application.", "ar": "نص مؤقت: لخّص سؤال البحث وتطبيقه." },
+      "challenge": { "en": "Placeholder: explain the research question, data, and limitations.", "fr": "Espace réservé : expliquez la question, les données et les limites.", "ar": "نص مؤقت: اشرح سؤال البحث والبيانات والقيود." },
+      "approach": { "en": "Placeholder: describe the method and experiments.", "fr": "Espace réservé : décrivez la méthode et les expériences.", "ar": "نص مؤقت: صف المنهج والتجارب." },
+      "outcome": { "en": "Placeholder: add findings, publication details, or next steps.", "fr": "Espace réservé : ajoutez les résultats, la publication ou les prochaines étapes.", "ar": "نص مؤقت: أضف النتائج أو تفاصيل النشر أو الخطوات القادمة." },
+      "role": "",
+      "period": "",
+      "collaborators": "",
+      "stack": [],
+      "gallery": [],
+      "demoUrl": "",
+      "sourceUrl": ""
+    },
+    {
+      "id": "project-08",
+      "published": true,
+      "featured": false,
+      "categoryKey": "ai",
+      "title": { "en": "AI Model Placeholder", "fr": "Projet de modèle IA", "ar": "مشروع نموذج ذكاء اصطناعي" },
+      "category": { "en": "Artificial Intelligence", "fr": "Intelligence Artificielle", "ar": "الذكاء الاصطناعي" },
+      "coverImage": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+      "imageHue": 140,
+      "summary": { "en": "Placeholder: describe the prediction task and intended use.", "fr": "Espace réservé : décrivez la tâche de prédiction et son usage.", "ar": "نص مؤقت: اشرح مهمة التنبؤ واستخدامها." },
+      "challenge": { "en": "Placeholder: describe the data and the problem you wanted to solve.", "fr": "Espace réservé : décrivez les données et le problème à résoudre.", "ar": "نص مؤقت: اشرح البيانات والمشكلة التي أردت حلها." },
+      "approach": { "en": "Placeholder: add feature engineering, model selection, and evaluation.", "fr": "Espace réservé : ajoutez les variables, le choix du modèle et l'évaluation.", "ar": "نص مؤقت: أضف هندسة الخصائص واختيار النموذج والتقييم." },
+      "outcome": { "en": "Placeholder: add performance, trade-offs, or lessons learned.", "fr": "Espace réservé : ajoutez les performances, compromis ou enseignements.", "ar": "نص مؤقت: أضف الأداء أو المفاضلات أو ما تعلمته." },
+      "role": "",
+      "period": "",
+      "collaborators": "",
+      "stack": [],
+      "gallery": [],
+      "demoUrl": "",
+      "sourceUrl": ""
+    }
+  ]
+}
